@@ -2,22 +2,20 @@
 using namespace std;
 
 int main() {
-    string s;
-    cin >> s;
+    int n;
+    cin >> n;
 
-    for (int i = 0; i < s.size(); i++) {
-        int count = 0;
+    int sum = 0;
+    int x;
 
-        for (int j = 0; j < s.size(); j++) {
-            if (s[i] == s[j])
-                count++;
-        }
-
-        if (count == 1) {
-            cout << s[i];
-            return 0;
-        }
+    for (int i = 0; i < n; i++) {
+        cin >> x;
+        sum = sum + x;
     }
 
-    cout << -1;
+    int total = (n + 1) * (n + 2) / 2;
+
+    cout << total - sum;
+
+    return 0;
 }
